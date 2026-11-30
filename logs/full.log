@@ -1,0 +1,27 @@
+Started 2026-11-30 05:07:55 mode = full workers = 8 
+R version 4.6.1 (2026-06-24 ucrt) | glmnet 5.2 | information-criterion gamma: 0 0.5 
+Design checks passed for 24 scenarios.
+Realized target pair correlations for rho=0,0.5,0.9: -8e-04, 0.5041, 0.902 
+Weighted Lasso first-order optimality check passed.
+Information criterion score checks passed.
+[05:08:34] Completed batch 1/20 | 10 repetitions | 38.1s
+[05:09:08] Completed batch 2/20 | 20 repetitions | 34.8s
+[05:09:44] Completed batch 3/20 | 30 repetitions | 36.1s
+[05:10:19] Completed batch 4/20 | 40 repetitions | 34.3s
+[05:10:54] Completed batch 5/20 | 50 repetitions | 34.8s
+[05:11:31] Completed batch 6/20 | 60 repetitions | 37.5s
+[05:12:03] Completed batch 7/20 | 70 repetitions | 31.5s
+[05:12:34] Completed batch 8/20 | 80 repetitions | 31.6s
+[05:13:09] Completed batch 9/20 | 90 repetitions | 34.7s
+[05:13:44] Completed batch 10/20 | 100 repetitions | 34.7s
+[05:14:16] Completed batch 11/20 | 110 repetitions | 32.4s
+[05:14:48] Completed batch 12/20 | 120 repetitions | 32.0s
+[05:15:22] Completed batch 13/20 | 130 repetitions | 33.9s
+[05:15:56] Completed batch 14/20 | 140 repetitions | 34.2s
+[05:16:28] Completed batch 15/20 | 150 repetitions | 32.3s
+[05:17:01] Completed batch 16/20 | 160 repetitions | 32.5s
+[05:17:35] Completed batch 17/20 | 170 repetitions | 34.0s
+[05:18:09] Completed batch 18/20 | 180 repetitions | 34.0s
+[05:18:44] Completed batch 19/20 | 190 repetitions | 35.4s
+[05:19:21] Completed batch 20/20 | 200 repetitions | 36.6s
+Finished 2026-11-30 05:19:24 with 57600 fit records.

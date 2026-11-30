@@ -1,0 +1,8 @@
+Started 2026-11-30 05:07:20 mode = audit workers = 2 
+R version 4.6.1 (2026-06-24 ucrt) | glmnet 5.2 | information-criterion gamma: 0 0.5 
+Design checks passed for 24 scenarios.
+Realized target pair correlations for rho=0,0.5,0.9: -8e-04, 0.5041, 0.902 
+Weighted Lasso first-order optimality check passed.
+Information criterion score checks passed.
+[05:07:37] Completed batch 1/1 | 2 repetitions | 15.8s
+Finished 2026-11-30 05:07:38 with 576 fit records.
